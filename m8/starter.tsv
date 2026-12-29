@@ -1,0 +1,5 @@
+Case	E_GPa	Density_g_cm3	Yield_MPa	b_mm	h_mm	Stock_USD	Minutes	Volume_mm3	Mass_g	I_mm4	Stress_MPa	Factor	Tip_mm	Cost_USD	Main_pass	Side_mm	Both_pass
+A	69	2.7	240	10	20	8	25
+B	72	2.81	480	10	20	16	25
+C	69	2.7	240	8	25	10	35
+D	200	7.85	350	10	20	6	40

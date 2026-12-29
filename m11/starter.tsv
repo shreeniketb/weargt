@@ -1,0 +1,4 @@
+Run	Reading_N	Tare_N	Radius_mm	Allowance_Nm	Limit_Nm	Corrected_N	Torque_Nm	Lower	Upper	Margin
+1	4.4	0.3	200	0.06	0.9
+2	4.6	0.3	200	0.06	0.9
+3	4.5	0.3	200	0.06	0.9

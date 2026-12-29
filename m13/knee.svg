@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="226.8pt" viewBox="0 0 576 226.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.8 
+L 576 226.8 
+L 576 0 
+L 0 0 
+z
+" style="fill: #f2f7fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 109.87515 148.312471 
+C 118.000303 148.312471 125.793765 145.084313 131.539116 139.338962 
+C 137.284467 133.593611 140.512624 125.80015 140.512624 117.674996 
+C 140.512624 109.549843 137.284467 101.756382 131.539116 96.011031 
+C 125.793765 90.26568 118.000303 87.037522 109.87515 87.037522 
+C 101.749997 87.037522 93.956535 90.26568 88.211184 96.011031 
+C 82.465833 101.756382 79.237676 109.549843 79.237676 117.674996 
+C 79.237676 125.80015 82.465833 133.593611 88.211184 139.338962 
+C 93.956535 145.084313 101.749997 148.312471 109.87515 148.312471 
+z
+" clip-path="url(#p37f435309d)" style="fill: #bee6de; stroke: #00756e; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 357.824941 59.962545 
+L 398.437407 59.962545 
+L 398.437407 30.75007 
+L 357.824941 30.75007 
+z
+" clip-path="url(#p37f435309d)" style="fill: #ab4915"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 109.87515 38.587563 
+L 109.87515 117.674996 
+" clip-path="url(#p37f435309d)" style="fill: none; stroke: #163550; stroke-width: 11; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 109.87515 117.674996 
+L 157.61261 193.912432 
+" clip-path="url(#p37f435309d)" style="fill: none; stroke: #163550; stroke-width: 9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 401.999904 38.587563 
+L 401.999904 117.674996 
+" clip-path="url(#p37f435309d)" style="fill: none; stroke: #163550; stroke-width: 11; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 401.999904 117.674996 
+L 449.737364 193.912432 
+" clip-path="url(#p37f435309d)" style="fill: none; stroke: #163550; stroke-width: 9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 359.24994 59.962545 
+L 357.824941 99.150012 
+L 401.999904 117.674996 
+" clip-path="url(#p37f435309d)" style="fill: none; stroke: #ab4915; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="109.87515" y="22.661329" transform="rotate(-0 109.87515 22.661329)">Local drive</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #00756e" x="198.937575" y="123.836244" transform="rotate(-0 198.937575 123.836244)">Motor</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="401.999904" y="20.523831" transform="rotate(-0 401.999904 20.523831)">Remote drive</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ab4915" x="489.63733" y="116.71125" transform="rotate(-0 489.63733 116.71125)">Cable</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 109.87515 124.79999 
+C 111.76472 124.79999 113.577153 124.049256 114.913282 122.713128 
+C 116.24941 121.377 117.000144 119.564567 117.000144 117.674996 
+C 117.000144 115.785426 116.24941 113.972993 114.913282 112.636865 
+C 113.577153 111.300737 111.76472 110.550002 109.87515 110.550002 
+C 107.98558 110.550002 106.173147 111.300737 104.837018 112.636865 
+C 103.50089 113.972993 102.750156 115.785426 102.750156 117.674996 
+C 102.750156 119.564567 103.50089 121.377 104.837018 122.713128 
+C 106.173147 124.049256 107.98558 124.79999 109.87515 124.79999 
+z
+" clip-path="url(#p37f435309d)" style="fill: #ffffff; stroke: #163550; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 401.999904 124.79999 
+C 403.889474 124.79999 405.701907 124.049256 407.038036 122.713128 
+C 408.374164 121.377 409.124898 119.564567 409.124898 117.674996 
+C 409.124898 115.785426 408.374164 113.972993 407.038036 112.636865 
+C 405.701907 111.300737 403.889474 110.550002 401.999904 110.550002 
+C 400.110334 110.550002 398.297901 111.300737 396.961772 112.636865 
+C 395.625644 113.972993 394.87491 115.785426 394.87491 117.674996 
+C 394.87491 119.564567 395.625644 121.377 396.961772 122.713128 
+C 398.297901 124.049256 400.110334 124.79999 401.999904 124.79999 
+z
+" clip-path="url(#p37f435309d)" style="fill: #ffffff; stroke: #163550; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p37f435309d">
+   <rect x="3.00024" y="6.52509" width="569.99952" height="213.74982"/>
+  </clipPath>
+ </defs>
+</svg>

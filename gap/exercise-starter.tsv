@@ -1,0 +1,17 @@
+Parameter	Value	Units
+Offset x	9	mm
+Offset y	12	mm
+Rotation	120	deg
+Initial cuff distance down	60	mm
+Effective stiffness	4	N/mm
+Radians		rad
+Cosine		unitless
+Sine		unitless
+Offset magnitude		mm
+Mismatch x		mm
+Mismatch y		mm
+Mismatch magnitude		mm
+Chord check		mm
+Ideal force magnitude		N
+Hypothetical budget	5	mm
+Ideal offset limit		mm

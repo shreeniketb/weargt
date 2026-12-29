@@ -1,0 +1,4 @@
+Candidate	Ratio	Forward	Reverse	Play_deg	Mass_kg	Peak_Nm	RMS_Nm	Speed_rad_s	Peak_A	Copper_W	Rotor_kgm2	Accel_Nm	Drag_Nm	Arc_mm	Screen
+A	8	0.92	0.85	1	0.45
+B	30	0.80	0.60	0.2	0.65
+C	15	0.86	0.78	0.7	0.55

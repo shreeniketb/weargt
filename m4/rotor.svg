@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245" font-family="Arial,sans-serif" font-size="20" fill="#103556">
+<title>For 36 degrees of knee movement, compare motor rotations at two reductions</title>
+<defs>
+<g id="turn"><circle r="26" fill="#e7f7f4" stroke="#00726d" stroke-width="2"/><path d="M12 -8 A15 15 0 1 1 -4 -14" fill="none" stroke="#00726d" stroke-width="3"/><path d="M3 -16L15 -4L16 -20" fill="#00726d"/></g>
+<g id="knee"><path d="M0 0V41" stroke="#234c70" stroke-dasharray="4 3" stroke-width="2"/><path d="M0 0L24.1 33.2" stroke="#195da4" stroke-width="7" stroke-linecap="round"/><circle r="6" fill="#123654"/><path d="M0 25 A25 25 0 0 0 14.7 20.23" stroke="#b66300" fill="none" stroke-width="3"/><text x="33" y="22">36°</text></g>
+</defs>
+<rect width="540" height="245" fill="#fff"/>
+<path d="M18 52H522M18 142H522" stroke="#b2c8d8"/>
+<g font-weight="bold"><text x="26" y="35">Knee</text><text x="147" y="35">Ratio</text><text x="255" y="35">Rotor revolutions</text></g>
+<use href="#knee" x="36" y="77"/><use href="#knee" x="36" y="169"/>
+<text x="148" y="104">10 : 1</text><text x="148" y="197">30 : 1</text>
+<use href="#turn" x="281" y="97"/><use href="#turn" x="281" y="190"/><use href="#turn" x="347" y="190"/><use href="#turn" x="413" y="190"/>
+<g font-size="28" font-weight="bold" fill="#006b63"><text x="482" y="107">1</text><text x="482" y="200">3</text></g></svg>

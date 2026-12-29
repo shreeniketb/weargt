@@ -1,0 +1,7 @@
+Case	Source_ms	Received_ms	Measured_deg	Reference_deg
+A	100	104	10	10
+A	100	124	10	12
+B	200	204	5	5
+B	210	214	4	6
+C	300	304	8	8
+C	290	314	9	9

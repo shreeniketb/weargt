@@ -1,0 +1,4 @@
+Case	Speed_deg_s	Delay_ms	Decel_deg_s2	Delay_deg	Brake_deg	Margin_deg	Boundary_ms
+A	100	40	1000
+B	120	60	900
+C	80	75	800

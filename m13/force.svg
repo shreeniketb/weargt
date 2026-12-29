@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="226.8pt" viewBox="0 0 576 226.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.8 
+L 576 226.8 
+L 576 0 
+L 0 0 
+z
+" style="fill: #f2f7fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 74.25018 188.471837 
+L 74.25018 32.440176 
+" clip-path="url(#p77abdd15ab)" style="fill: none; stroke: #163550; stroke-width: 7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 74.25018 188.471837 
+L 255.937527 80.280072 
+" clip-path="url(#p77abdd15ab)" style="fill: none; stroke: #163550; stroke-width: 6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 255.937527 188.471837 
+L 255.937527 80.280072 
+" clip-path="url(#p77abdd15ab)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #00756e; stroke-width: 2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 74.25018 188.471837 
+L 255.937527 188.471837 
+" clip-path="url(#p77abdd15ab)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #00756e; stroke-width: 2"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 255.937527 78.283074 
+Q 255.937527 49.001535 255.937527 21.956063 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 253.537527 26.756063 
+L 255.937527 21.956063 
+L 258.337527 26.756063 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="295.124994" y="43.11141" transform="rotate(-0 295.124994 43.11141)">Force</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="159.750108" y="213.12704" transform="rotate(-0 159.750108 213.12704)">Moment arm</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #00756e" x="451.874862" y="82.119325" transform="rotate(-0 451.874862 82.119325)">Trace the force line</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="451.874862" y="124.071234" transform="rotate(-0 451.874862 124.071234)">Measure perpendicular</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="451.874862" y="165.287144" transform="rotate(-0 451.874862 165.287144)">distance from pivot</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.25018 195.831821 
+C 76.13975 195.831821 77.952183 195.056326 79.288312 193.676131 
+C 80.62444 192.295936 81.375174 190.423727 81.375174 188.471837 
+C 81.375174 186.519946 80.62444 184.647737 79.288312 183.267542 
+C 77.952183 181.887347 76.13975 181.111853 74.25018 181.111853 
+C 72.36061 181.111853 70.548177 181.887347 69.212048 183.267542 
+C 67.87592 184.647737 67.125186 186.519946 67.125186 188.471837 
+C 67.125186 190.423727 67.87592 192.295936 69.212048 193.676131 
+C 70.548177 195.056326 72.36061 195.831821 74.25018 195.831821 
+z
+" clip-path="url(#p77abdd15ab)" style="fill: #ffffff; stroke: #163550; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p77abdd15ab">
+   <rect x="3.00024" y="3.00024" width="569.99952" height="220.79952"/>
+  </clipPath>
+ </defs>
+</svg>

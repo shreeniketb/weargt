@@ -1,0 +1,5 @@
+Phase	Duration (s)	Biological moment (Nm)	Angular velocity (rad/s)	Assistance fraction	Assistance torque (Nm)	Mechanical power (W)	Mechanical work (J)	Torque squared x time (Nm² s)
+1	0.2	40	-1	25%
+2	0.3	100	2	25%
+3	0.3	60	3	25%
+4	0.2	20	-2	25%

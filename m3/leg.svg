@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 352" role="img" aria-labelledby="title desc"><title id="title">How horizontal reach cancels</title><desc id="desc">Two equal links. The thigh projects 304 millimeters forward and the shank projects 304 millimeters back. The ankle is 608 millimeters below the hip.</desc>
+<defs><pattern id="grid" width="30.4" height="30.4" x="144" y="56" patternUnits="userSpaceOnUse"><path d="M0 30.4V0H30.4" fill="none" stroke="#d9e7f3"/></pattern><marker id="tip" orient="auto-start-reverse" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#425d78"/></marker></defs>
+<rect width="460" height="352" rx="14" fill="#f8fafc"/><rect x="15" y="36" width="430" height="276" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#101e3d">
+<text x="20" y="24" font-weight="bold">Hip-fixed frame</text><text x="267" y="24">100 mm per square</text>
+<path d="M144 56H416M144 56V321" stroke="#48617b" stroke-width="1.6" fill="none" marker-end="url(#tip)"/>
+<text x="420" y="61">+x</text><text x="134" y="340">+y</text>
+<path d="M236.43 56V241M144 148.43H237M144 241H237M236.43 148.43L292 204" fill="none" stroke="#748ba2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M59 56H127M59 241H127M59 56V241" stroke="#516a84" fill="none"/><text transform="translate(48 205) rotate(-90)">608.1 mm down</text>
+<path d="M144 56L236.43 148.43" stroke="#2563eb" stroke-width="10"/><path d="M236.43 148.43L144 240.86" stroke="#00796d" stroke-width="10"/>
+<path d="M144 107A51 51 0 0 0 180.06 92.06M260.5 172.5A34 34 0 0 1 212.38 172.5" fill="none" stroke="#af6500" stroke-width="2.5"/>
+<g fill="#e5b94c" stroke="#101e3d" stroke-width="2"><circle cx="144" cy="56" r="7"/><circle cx="236.43" cy="148.43" r="7"/><circle cx="144" cy="240.86" r="7"/></g>
+<text x="99" y="47">Hip</text><text x="251" y="149">Knee</text><text x="93" y="263">Ankle</text>
+<text x="150" y="128" fill="#874c00">45°</text><text x="220" y="201" fill="#874c00">90°</text>
+<text x="269" y="89" fill="#174da1">Thigh</text><text x="269" y="111" fill="#174da1"><tspan font-style="italic">L</tspan><tspan baseline-shift="sub" font-size="12">t</tspan> = 430 mm</text>
+<text x="301" y="199" fill="#006457">Shank</text><text x="301" y="221" fill="#006457"><tspan font-style="italic">L</tspan><tspan baseline-shift="sub" font-size="12">s</tspan> = 430 mm</text>
+<path d="M144 269H236.43M236.43 296H144" stroke="#425d78" stroke-width="2" marker-end="url(#tip)"/>
+<text x="252" y="275" fill="#174da1">+304.1 mm</text><text x="252" y="302" fill="#006457">−304.1 mm</text><text x="252" y="334" font-weight="bold">Net reach x = 0</text></g></svg>

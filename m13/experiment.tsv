@@ -1,0 +1,7 @@
+﻿Decision	Lead	Hypothesis	Reference	Method	Output and units	Uncertainty	Stop or block if	Evidence file	Reviewer	Decision rule	Due
+Cable route		Route B reduces peak tension	Route A, same target moment	Measure perpendicular distance on CAD at matched poses and divide moment by distance	Minimum arm mm and peak tension N	Repeat with anchor offsets	Arm reaches zero, reverses or blocks release	Attach annotated CAD		Retain B for further study only if advantage persists across offsets and geometry gates pass	
+Drive placement		Remote layout reduces distal mass	Local with identical system boundary	Sum all distal parts including mounts and cables	Mass g	Bound unweighed items	Missing retention or release design	Attach BOM		Revisit rating if intervals overlap	
+											
+											
+											
+											

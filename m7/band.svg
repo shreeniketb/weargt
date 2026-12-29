@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="244.8pt" viewBox="0 0 648 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 648 244.8 
+L 648 0 
+L 0 0 
+z
+" style="fill: #f2f7fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 136.8 208.8 
+C 158.949763 208.8 180.195311 199.999806 195.857558 184.337558 
+C 211.519806 168.675311 220.32 147.429763 220.32 125.28 
+C 220.32 103.130237 211.519806 81.884689 195.857558 66.222442 
+C 180.195311 50.560194 158.949763 41.76 136.8 41.76 
+C 114.650237 41.76 93.404689 50.560194 77.742442 66.222442 
+C 62.080194 81.884689 53.28 103.130237 53.28 125.28 
+C 53.28 147.429763 62.080194 168.675311 77.742442 184.337558 
+C 93.404689 199.999806 114.650237 208.8 136.8 208.8 
+z
+" clip-path="url(#p4a6db1d343)" style="fill: #132f49; fill-opacity: 0.086275; stroke: #132f49; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 184.705104 56.864421 
+C 170.666831 47.034716 153.937567 41.76 136.8 41.76 
+C 119.662433 41.76 102.933169 47.034716 88.894896 56.864421 
+" clip-path="url(#p4a6db1d343)" style="fill: none; stroke: #00786e; stroke-width: 8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="m8716f0cecf" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #132f49"/>
+    </defs>
+    <g clip-path="url(#p4a6db1d343)">
+     <use xlink:href="#m8716f0cecf" x="136.8" y="125.28" style="fill: #132f49; stroke: #132f49"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <path d="M 136.8 125.28 
+L 184.705104 56.864421 
+" clip-path="url(#p4a6db1d343)" style="fill: none; stroke: #00786e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 136.8 125.28 
+L 88.894896 56.864421 
+" clip-path="url(#p4a6db1d343)" style="fill: none; stroke: #00786e; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #132f49" x="136.8" y="92.59125" transform="rotate(-0 136.8 92.59125)">Δθ</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b45018" x="440.64" y="73.15125" transform="rotate(-0 440.64 73.15125)">Orange   ·   tension along band</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #00786e" x="440.64" y="130.798125" transform="rotate(-0 440.64 130.798125)">Teal   ·   arc of length r Δθ</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #132f49" x="440.64" y="188.35125" transform="rotate(-0 440.64 188.35125)">Width w extends into the page</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 186.343908 58.011924 
+Q 206.821369 72.350397 224.55131 84.765035 
+" style="fill: none; stroke: #b45018; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 221.995964 80.045903 
+L 224.55131 84.765035 
+L 219.242797 83.977833 
+" style="fill: none; stroke: #b45018; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 87.256092 58.011924 
+Q 66.778631 72.350397 49.04869 84.765035 
+" style="fill: none; stroke: #b45018; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 54.357203 83.977833 
+L 49.04869 84.765035 
+L 51.604036 80.045903 
+" style="fill: none; stroke: #b45018; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4a6db1d343">
+   <rect x="0" y="0" width="648" height="244.8"/>
+  </clipPath>
+ </defs>
+</svg>

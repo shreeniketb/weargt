@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="226.8pt" viewBox="0 0 576 226.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.8 
+L 576 226.8 
+L 576 0 
+L 0 0 
+z
+" style="fill: #f2f7fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="288" y="34.279429" transform="rotate(-0 288 34.279429)">Master datums and envelopes</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="109.87515" y="135.11121" transform="rotate(-0 109.87515 135.11121)">Frame</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 286.105575 50.738175 
+Q 198.938257 79.911844 113.891398 108.375827 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 119.204944 109.128308 
+L 113.891398 108.375827 
+L 117.681511 104.576479 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="288" y="135.11121" transform="rotate(-0 288 135.11121)">Drive</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 288 52.101764 
+Q 288 79.910374 288 105.482916 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 290.4 100.682916 
+L 288 105.482916 
+L 285.6 100.682916 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #163550" x="466.12485" y="135.11121" transform="rotate(-0 466.12485 135.11121)">Harness</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 289.894425 50.738175 
+Q 377.061743 79.911844 462.108602 108.375827 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 458.318489 104.576479 
+L 462.108602 108.375827 
+L 456.795056 109.128308 
+" style="fill: none; stroke: #ab4915; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #00756e" x="288" y="196.199077" transform="rotate(-0 288 196.199077)">Shared references flow down to independently owned parts.</text>
+   </g>
+  </g>
+ </g>
+</svg>

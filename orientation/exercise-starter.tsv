@@ -1,0 +1,16 @@
+Quantity	Value	Units	Force (N)	Moment (N·m)	Assistance (N·m)
+Pilot mass	75	kg			
+Illustrative force	300	N	200		
+Moment arm	0.15	m	250		
+Angular speed	0	rad/s	300		
+Assist fraction	0.20	fraction	350		
+Gravity	9.81	m/s²	400		
+Pilot weight		N	450		
+Load moment magnitude		N·m	500		
+Assist torque magnitude		N·m			
+Remaining magnitude		N·m			
+Mechanical hold power		W			
+Comparison arm	0.20	m			
+Comparison moment		N·m			
+Comparison assistance		N·m			
+Percent change in moment		%			

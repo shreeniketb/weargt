@@ -1,0 +1,6 @@
+﻿System	Evidence	Condition	Comparator	Finding	Keep	Limit	Source
+Collins	Experiment	1.25 m/s walking	No device	7.2% mean reduction in net metabolic rate at 180 Nm/rad	Sweep rates	No squat validation	https://pmc.ncbi.nlm.nih.gov/articles/PMC4481882/
+Ding	Experiment	1.5 m/s walking with 23 kg	Worn unpowered	8.5% mean reduction for ESLP	Measure delivered timing	No significant metabolic winner among powered profiles	https://doi.org/10.1186/s12984-016-0196-8
+Huang	Engineering study	Medium installed system	Unilateral vs bilateral	2.1 vs 3.5 kg	Separate shared parts	Mass alone cannot predict assistance	https://pmc.ncbi.nlm.nih.gov/articles/PMC9629792/
+HULC	Manufacturer	Load carriage	No matched comparison here	Hydraulic load path	Draw reactions	Hydraulics prohibited in supplied rules	https://news.lockheedmartin.com/2011-06-30-Lockheed-Martins-HULC-TM-Robotic-Exoskeleton-Enters-Biomechanical-Testing-at-U-S-Army-Natick-Soldier-Systems-Center
+EksoNR	Clinical study	Supervised gait	Different population from ACE	Step initiation depends on mode	Check transitions	No competition performance inference	https://pmc.ncbi.nlm.nih.gov/articles/PMC10355131/

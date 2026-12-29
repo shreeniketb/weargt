@@ -1,0 +1,4 @@
+Case	Start_ms	Next_start_ms	Command_ms	Delay_ms	Period_ms	Command_pct	Output_ms	Output_pct	Shift_points	Inside_window
+A	0	1000	400	60
+B	1000	1800	1320	60
+C	1800	2500	2080	90
